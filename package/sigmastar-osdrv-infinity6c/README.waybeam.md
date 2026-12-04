@@ -45,6 +45,15 @@ on a musl rootfs. `libmi_ive` needs just five stable MI_SYS symbols
 (`MI_SYS_MMA_Alloc/Free`, `MI_SYS_Mmap/Munmap`, `MI_SYS_FlushInvCache`), so it
 rides fine on the MI stack osdrv already installs.
 
+**Exception: the lean Maruko image** (`devices/waybeam-lean-maruko`) replaces the
+rest of the MI stack in its overlay. With osdrv's 2022-09-07 set the 2024-06-18
+kernel's ISP rejects the AE structure ("Structure size not match (112,108)")
+and the picture stays black. Its set is waybeam_venc's `vendor-libs/maruko`
+(the libraries venc builds against) plus `libmi_rgn.so` of the same 20240618
+build. Those are not the BSP's uClibc `libmi_sys` above, and they run on the
+musl rootfs with `/lib/ld-uClibc.so.1` and `/lib/libc.so.0` → `libc.so`. The
+other Maruko images still get osdrv's set.
+
 Overriding the blob here (rather than adding a separate package that installs
 over osdrv) keeps a single writer for `/usr/lib/libmi_ive.so` and avoids
 install-order races under `BR2_PER_PACKAGE_DIRECTORIES`. The upstream
