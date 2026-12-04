@@ -16,7 +16,7 @@
     "sliceCount": 6,
     "frameGateCloseSlots": 0,
     "frameGateMaxClosedMs": 0,
-    "resilience": "racing",
+    "resilience": "sweep",
     "intraRefreshQp": 0,
     "framing": "off",
     "lowLatency": true
