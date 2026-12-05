@@ -24,7 +24,6 @@
   "outgoing": {
     "enabled": true,
     "server": "unix://now-video",
-    "streamMode": "rtp",
     "maxPayloadSize": 1400,
     "connectedUdp": false,
     "allowUnixEncoderStall": false,
