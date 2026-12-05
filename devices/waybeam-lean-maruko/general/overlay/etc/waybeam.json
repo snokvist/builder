@@ -10,7 +10,6 @@
   },
   "isp": {
     "sensorBin": "",
-    "aeEngine": "sdk",
     "aeFps": 15,
     "gainMax": 0,
     "awbMode": "auto",
@@ -30,8 +29,6 @@
     "gopSize": 2.0,
     "qpDelta": -12,
     "frameLost": true,
-    "sceneThreshold": 0,
-    "sceneHoldoff": 2,
     "resilience": "racing",
     "zoomX": 0.5,
     "zoomY": 0.5,
@@ -45,7 +42,6 @@
   "outgoing": {
     "enabled": true,
     "server": "unix://now-video",
-    "streamMode": "rtp",
     "maxPayloadSize": 1400,
     "connectedUdp": false,
     "audioPort": 0,
@@ -73,15 +69,6 @@
     "codec": "opus",
     "volume": 80,
     "mute": false
-  },
-  "imu": {
-    "enabled": false,
-    "i2cDevice": "/dev/i2c-1",
-    "i2cAddr": "0x68",
-    "sampleRateHz": 200,
-    "gyroRangeDps": 1000,
-    "calFile": "/etc/imu.cal",
-    "calSamples": 400
   },
   "record": {
     "enabled": false,
