@@ -4,8 +4,8 @@
 #
 ################################################################################
 
-# Pinned: an image is a tested set. 0.95.0 (#166).
-WAYBEAM_VERSION = 63317c07f4690542332f3c2ffb217778ad117087
+# Pinned: an image is a tested set. 0.96.31 (OpenIPC/waybeam #200).
+WAYBEAM_VERSION = dd150d8a3cfa435cf434b85e821ceef9c2a19351
 WAYBEAM_SITE = https://github.com/OpenIPC/waybeam.git
 WAYBEAM_SITE_METHOD = git
 WAYBEAM_GIT_SUBMODULES = YES
