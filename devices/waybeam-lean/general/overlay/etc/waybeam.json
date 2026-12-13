@@ -54,7 +54,7 @@
     "maxPayloadSize": 1400,
     "fec": true,
     "connectedUdp": false,
-    "allowUnixEncoderStall": false,
+    "allowUnixEncoderStall": true,
     "audioPort": 0,
     "sidecarPort": 5602
   },

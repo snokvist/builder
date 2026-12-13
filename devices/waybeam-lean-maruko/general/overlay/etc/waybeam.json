@@ -47,7 +47,7 @@
     "audioPort": 0,
     "sidecarPort": 5602,
     "fec": true,
-    "allowUnixEncoderStall": false
+    "allowUnixEncoderStall": true
   },
   "discovery": {
     "enabled": true,
