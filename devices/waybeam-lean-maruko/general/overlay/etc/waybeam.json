@@ -1,5 +1,6 @@
 {
   "system": {
+    "ctlSocket": "/var/run/waybeam.ctl",
     "webPort": 80,
     "overclockLevel": 1,
     "verbose": false
